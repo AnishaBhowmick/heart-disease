@@ -1,0 +1,4 @@
+gender,age,ap_hi,ap_lo,cholesterol,gluc,smoke,alco,active,cardio
+1,21936,140,90,1,1,0,0,1,0
+2,19932,170,110,3,2,1,0,0,1
+1,24280,130,80,2,1,0,0,1,0
